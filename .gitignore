@@ -128,3 +128,7 @@ JUNIT_SESSION/
 ##Profiler
 /profile.jfr
 /.profileconfig.json
+stage/
+stage-java/
+out/
+__pycache__/
