@@ -268,7 +268,7 @@ public final class CraftScreen extends CubeScreen {
     }
 
     private void doHotbarThings(int hotbarIndex) {
-        if(!search) {
+        if(!search && index > -1 && index < fCubeReg.length) {
             if(Arrays.stream(replicated).anyMatch(o -> o.id.equals(fCubeReg[index].id))) {
                 hotbar.put(hotbarIndex, fCubeReg[index]);
             }

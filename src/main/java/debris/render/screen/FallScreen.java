@@ -58,7 +58,7 @@ public class FallScreen extends CubeScreen {
         infoScroll = 0;
         if(search) {
             search = false;
-        } else { //Access selected cube, according to index.
+        } else if(index < fCubeReg.length) { //Access selected cube, according to index.
             game.currentScreen = new CubeInfoScreen(this, game, window, fCubeReg[index], true);
         }
     }

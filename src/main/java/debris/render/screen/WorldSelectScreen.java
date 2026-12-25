@@ -47,8 +47,9 @@ public class WorldSelectScreen extends MenuScreen {
                 try {
                     BufferedReader reader = new BufferedReader(new FileReader(preview, StandardCharsets.UTF_8));
 
-                    for(int y = 1; y < 14; y++) {
-                        textG.putString(boxLen-10, y, reader.readLine());
+                    String line;
+                    for(int y = 1; y < 14 && (line = reader.readLine()) != null; y++) {
+                        textG.putString(boxLen-10, y, line);
                     }
 
                     reader.close();
@@ -83,7 +84,7 @@ public class WorldSelectScreen extends MenuScreen {
                 }
                 options.remove(cursorIndex);
                 confirm = -1;
-                cursorIndex = Math.min(cursorIndex,options.size()-1); //If last index, be sure cursor is set back to within bounds.
+                cursorIndex = Math.max(0, Math.min(cursorIndex,options.size()-1)); //If last index, be sure cursor is set back to within bounds.
             } else {
                 confirm = cursorIndex;
             }
