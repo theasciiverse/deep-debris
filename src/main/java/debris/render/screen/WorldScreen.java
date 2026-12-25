@@ -299,7 +299,7 @@ public class WorldScreen extends GameScreen {
         } else {
             //Draw total count of cubes, minus the worldcube.
             String score = String.valueOf(world.getPhysicalCubeCount()-1);
-            String score2 = (game.tickAcceleration > 1 ? "⏩" : "") + world.getTicksElapsed();
+            String score2 = (game.tickAcceleration > 1 ? "»" : "") + world.getTicksElapsed();
             textG.setBackgroundColor(backColour).setForegroundColor(TextColor.ANSI.WHITE_BRIGHT).putString(maxLen-score.length(), startY, score)
                     .putString(maxLen-score.length()-score2.length()-1, startY, score2);
         }
