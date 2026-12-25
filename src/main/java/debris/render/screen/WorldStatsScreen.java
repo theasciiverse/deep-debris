@@ -15,9 +15,9 @@ import it.unimi.dsi.fastutil.ints.Int2IntLinkedOpenHashMap;
 import it.unimi.dsi.fastutil.ints.Int2IntMap;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 
-import java.awt.*;
-import java.awt.datatransfer.Clipboard;
-import java.awt.datatransfer.StringSelection;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.*;
 import java.util.List;
 
@@ -38,8 +38,13 @@ public class WorldStatsScreen extends MenuScreen {
         super(returnScreen, game, window, List.of(
                 new MenuOption("menu.return", (o, g, w, s) -> s.rt()),
                 new MenuOption("menu.world.stats.copy", (o, g, w, s) -> {
-                    Clipboard clipboard = Toolkit.getDefaultToolkit().getSystemClipboard();
-                    clipboard.setContents(new StringSelection(((WorldStatsScreen)s).copyStats()), null);
+                    try {
+                        Path file = Files.createDirectories(Path.of("screenshots")).resolve("stats-"+TextUtil.standardDateFormat()+".txt");
+                        Files.writeString(file, ((WorldStatsScreen)s).copyStats());
+                        s.currentTooltip = file.toString();
+                    } catch(IOException e) {
+                        throw new RuntimeException(e);
+                    }
                 }),
                 new MenuOption("menu.world.setting.seed", (o, g, w, s) -> s.rt()),
                 new MenuOption("menu.world.stats.uniques", (o, g, w, s) -> s.rt()),

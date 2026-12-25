@@ -29,7 +29,7 @@ public final class GameSettings {
     @Option public AbilitySimplification simpleAbilityList = AbilitySimplification.NONE;
     @Option public AbilitySimplification simpleAbilityListCubescreens = AbilitySimplification.NONE;
     @Option public boolean notation = true;
-    @Option public boolean shiftIsAttackModifier = false;
+    @Option public boolean shiftIsAttackModifier = true;
     @Option public boolean cacheSounds = true;
     @Option public int tickAbilityCap = 400000;
     @Option public boolean exileLagCulprits = true;

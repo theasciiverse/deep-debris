@@ -14,10 +14,6 @@ import java.util.List;
 public class AccessibilityConfigScreen extends BaseConfigScreen {
     public AccessibilityConfigScreen(GameScreen returnScreen, Game game, Screen window) {
         super(returnScreen, game, window, List.of(
-                new MenuOption("menu.setting.text_size_restart", (option, game2, window2, screen) -> {
-                    game2.getSettings().textSize += 2;
-                    if(game2.getSettings().textSize > 60) {game2.getSettings().textSize = 28;}
-                }),
                 new MenuOption("menu.setting.tick_time", (option, game2, window2, screen) -> {
                     game2.getSettings().tickRate = (float)MathUtil.round(game2.getSettings().tickRate+0.1f, 1);
                     if(game2.getSettings().tickRate > 2f) {game2.getSettings().tickRate = 1f;}
@@ -49,7 +45,6 @@ public class AccessibilityConfigScreen extends BaseConfigScreen {
         super.display(textG);
         List<String> sStrings = new ArrayList<>();
 
-        sStrings.add(String.valueOf(settings.textSize));
         sStrings.add(String.valueOf(settings.tickRate));
         sStrings.add(TextUtil.translate("word."+settings.allowPausedMovement));
         sStrings.add(TextUtil.translate("word."+settings.hurtAutoPause));

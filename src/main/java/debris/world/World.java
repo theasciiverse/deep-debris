@@ -126,12 +126,7 @@ public class World {
             settings = game.getSettings();
         }
         //Establish game version (used to determine missing content when updated).
-        Scanner versionFinder;
-        try {
-            versionFinder = new Scanner(new File("VERSION"));
-        } catch(FileNotFoundException e) {
-            throw new RuntimeException(e);
-        }
+        Scanner versionFinder = new Scanner(World.class.getResourceAsStream("/VERSION"));
         this.gameVersion = versionFinder.nextLine();
         versionFinder.close();
 
@@ -1635,12 +1630,7 @@ public class World {
     }
 
     protected void versionMatchCubes() {
-        Scanner versionFinder;
-        try {
-            versionFinder = new Scanner(new File("VERSION"));
-        } catch(FileNotFoundException e) {
-            throw new RuntimeException(e);
-        }
+        Scanner versionFinder = new Scanner(World.class.getResourceAsStream("/VERSION"));
         String currentVersion = versionFinder.nextLine();
         versionFinder.close();
         if(gameVersion != null && !gameVersion.equals(currentVersion)) { //If game versions mismatch, there may be
