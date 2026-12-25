@@ -21,6 +21,9 @@ its sounds.
   Windows upstream opens a window. There `deep-debris.exe`
   (`asciiverse/deep-debris.c`) holds the console and passes keys and window
   sizes to the game.
+- **A new window size** no longer moves the whole picture up a row now and then
+  (`SteadyTerminal.java`, new, `Game.java`): the game drew while Lanterna had the
+  cursor in the far corner to measure the window.
 - **Shift attacks** by default, with the arrow keys (`GameSettings.java`): many
   terminals don't pass on Ctrl with an arrow key. Alt with a number still works;
   the tutorial says both (`locale_en.properties`).

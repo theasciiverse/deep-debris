@@ -4,7 +4,6 @@ package debris;
 import com.googlecode.lanterna.graphics.TextGraphics;
 import com.googlecode.lanterna.screen.Screen;
 import com.googlecode.lanterna.screen.TerminalScreen;
-import com.googlecode.lanterna.terminal.DefaultTerminalFactory;
 import com.googlecode.lanterna.terminal.Terminal;
 import debris.assets.AssetManager;
 import debris.assets.AudioManager;
@@ -70,7 +69,7 @@ public final class Game {
         try {
             //Always the terminal it was started in; on Windows the launcher holds the console.
             terminal = LauncherTerminal.available() ? new LauncherTerminal() :
-                    new DefaultTerminalFactory().setForceTextTerminal(true).createTerminal();
+                    new SteadyTerminal();
             window = new TerminalScreen(terminal);
 
             window.setCursorPosition(null);
