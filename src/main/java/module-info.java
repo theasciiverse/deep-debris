@@ -6,6 +6,7 @@ module debris {
     requires org.checkerframework.checker.qual;
     requires com.google.gson;
     requires ini4j;
+    requires jorbis;
     requires org.apache.logging.log4j;
     requires org.apache.commons.rng.simple;
     requires org.apache.commons.rng.core;

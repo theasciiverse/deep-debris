@@ -4,7 +4,6 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 import javax.sound.sampled.AudioInputStream;
-import javax.sound.sampled.AudioSystem;
 import javax.sound.sampled.UnsupportedAudioFileException;
 import java.awt.*;
 import java.io.BufferedInputStream;
@@ -49,16 +48,14 @@ public final class AssetManager {
     }
 
     public AudioInputStream getAssetAsAudio(String link) {
-        InputStream ioStream = new BufferedInputStream(this.getAsset(link));
-
         try {
-            return AudioSystem.getAudioInputStream(ioStream);
+            return SoundFiles.open(new BufferedInputStream(this.getAsset(SoundFiles.locate(link))));
         } catch(UnsupportedAudioFileException|IOException e) {
             throw new RuntimeException(e);
         }
     }
 
     public boolean doesResourceExist(String resourceLink) {
-        return this.getClass().getResource(resourceLink) != null;
+        return this.getClass().getResource(SoundFiles.locate(resourceLink)) != null;
     }
 }

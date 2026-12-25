@@ -11,15 +11,21 @@ plugins {
 }
 
 group 'game.debris'
-ext.revision = 'git rev-list --count HEAD'.execute().text.trim()
-ext.branch = 'git rev-parse --abbrev-ref HEAD'.execute().text.trim()
-version = "${branch}.a${revision}"
+version = 'main.a1890' //Upstream counts its commits, which aren't here.
 new File(".", "VERSION").write("$version")
 
+
+processResources { //So the game finds it wherever it's started.
+    from('VERSION')
+}
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 extraJavaModuleInfo {
+    module("jorbis-0.0.17.jar", "jorbis", "0.0.17") {
+        exports("com.jcraft.jogg")
+        exports("com.jcraft.jorbis")
+    }
     module("ini4j-0.5.4.jar", "ini4j", "0.5.4") {
         exports("org.ini4j")
         exports("org.ini4j.spi")
@@ -105,6 +111,7 @@ dependencies {
     implementation 'com.google.code.gson:gson:2.13.1' //For parsing json
     implementation 'org.ini4j:ini4j:0.5.4' //For parsing .ini
     implementation 'org.apache.commons:commons-rng-simple:1.5' //For RNG
+    implementation 'org.jcraft:jorbis:0.0.17' //For the sounds, which are Ogg Vorbis
 
     // Use Lanterna on Windows?
     implementation 'net.java.dev.jna:jna:5.17.0'
