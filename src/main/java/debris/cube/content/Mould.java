@@ -12,7 +12,7 @@ import java.util.List;
 
 public class Mould extends Cube {
     public Mould() {
-        super("mould", "\uE81E", 2F, 2F, CubeCategory.VOLATILE, (byte)-31, 4, 1, 2, 1, 0, 0,
+        super("mould", "⁂", 2F, 2F, CubeCategory.VOLATILE, (byte)-31, 4, 1, 2, 1, 0, 0,
                 new ArrayList<>(List.of(
                         new Moulding(),
                         new Weight().setHover((short)9),

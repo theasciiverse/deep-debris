@@ -10,7 +10,7 @@ import java.util.List;
 
 public class OrdealCircuitry extends Cube {
     public OrdealCircuitry() {
-        super("ordeal_circuitry", "﷽", 0F, 0F, CubeCategory.UNIQUE, (byte)1, 250, 0, 0, 50, 100, 100,
+        super("ordeal_circuitry", "⌹", 0F, 0F, CubeCategory.UNIQUE, (byte)1, 250, 0, 0, 50, 100, 100,
                 new ArrayList<>(List.of(
                         new Ordeal(),
                         new WorldCircuitry()

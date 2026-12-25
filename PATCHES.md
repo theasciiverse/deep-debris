@@ -26,7 +26,11 @@ its sounds.
   the tutorial says both (`locale_en.properties`).
 - Three symbols take two columns in a terminal and pushed the rest of the row
   aside: acid, the ordeal's terrain and the fast-forward sign have others
-  (`Acid.java`, `OrdealTerrain.java`, `WorldScreen.java`).
+  (`Acid.java`, `OrdealTerrain.java`, `WorldScreen.java`). The ordeal's
+  circuitry was drawn with the Bismillah, which most fonts make many columns
+  wide and which doesn't belong on something to destroy; it has another too
+  (`OrdealCircuitry.java`). Mould had a private character that only upstream's
+  own font knows (`Mould.java`).
 - About shows the address, and the statistics go to a file in `screenshots`,
   instead of to the clipboard, which needs a desktop. The setting for the
   window's text size is gone (`StartScreen.java`, `WorldStatsScreen.java`,

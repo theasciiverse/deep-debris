@@ -1,0 +1,49 @@
+schema_version = 1
+id = "deep-debris"
+kind = "game"
+title = "Deep Debris"
+description = "Stand on a small square of stone while the sky drops things on it: rocks, pumpkins, bees, volcanoes. Dodge them, break them for parts, and build with what you learn."
+year = 2024
+license = "AGPL-3.0-only"
+repo = "theasciiverse/deep-debris"
+provenance = "Abstruse Paradox has been building Deep Debris in Java since February 2024, and it is still growing."
+changes = "PATCHES.md"
+topics = ["survival", "crafting", "building", "falling", "cubes", "real-time", "3d", "sound", "java"]
+genre = "sandbox"
+new = true
+
+[developer]
+name = "Asciiverse"
+url = "https://asciiverse.sh"
+
+# the source of December 8, 2026 (commit e5c2fd61, no versions upstream);
+# PATCHES.md in theasciiverse/deep-debris
+[upstream]
+name = "Abstruse Paradox"
+url = "https://reverie-requiem.itch.io/debris"
+git = "https://gitlab.com/Absthistle/debris"
+
+# saves and settings in $XDG_STATE_HOME/deep-debris; brings its own Java runtime
+[exec]
+game = "deep-debris"
+args = []
+
+# made for 64x18
+[min_terminal]
+cols = 64
+rows = 18
+
+# plays silently without ALSA
+[requires]
+utf8 = true
+color = "256"
+mouse = false
+system_deps = ["libasound2"]
+
+# 80x24, asciiverse/record-preview.sh
+[media]
+cast = "asciiverse/deep-debris.cast"
+thumbnail_at = 31.0
+
+[release]
+source = "github"
