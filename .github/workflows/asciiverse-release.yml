@@ -1,3 +1,4 @@
+# (Asciiverse packaging)
 # Builds Deep Debris for the Asciiverse catalog: one archive per target,
 # named deep-debris-<target>.tar.gz (.zip for Windows), plus a SHA256SUMS
 # file, attached to a GitHub release (hub/catalog/SCHEMA.md,

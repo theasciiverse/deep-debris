@@ -1,3 +1,4 @@
+# (Asciiverse packaging)
 # Installs a release through av and starts it on the same six machines as hub's
 # smoke test, before the title is in the public catalog. Afterwards hub's own
 # smoke workflow does this. By hand: -f tag=v20261208-av.1

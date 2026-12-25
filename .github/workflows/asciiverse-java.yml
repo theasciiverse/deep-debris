@@ -1,3 +1,4 @@
+# (Asciiverse packaging)
 # Tests the package without a Java runtime, deep-debris-java.tar.gz, of
 # a release: with several Javas and without one. By hand, after a release. LeTrain's
 # copy has more: a Mac without Java, and the distributions' headless ones; the
