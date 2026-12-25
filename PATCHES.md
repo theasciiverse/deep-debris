@@ -48,6 +48,8 @@ its sounds.
   while a search finds nothing, Up in an empty list of saves, and a save with a
   short preview (`FallScreen.java`, `CraftScreen.java`, `MenuScreen.java`,
   `WorldSelectScreen.java`).
+- `License/` is now `licenses/`: on Windows and macOS its name is the same as that
+  of the file `LICENSE`, and a checkout there lost the file.
 - `build.gradle`: a fixed version instead of a count of commits; `VERSION` goes
   in the jar.
 - `asciiverse/build.sh` (new): one jar with the libraries for every platform
@@ -57,7 +59,7 @@ its sounds.
 - **A package without Java**, `deep-debris-java.tar.gz` (`asciiverse/build.sh
   small`, `asciiverse/deep-debris-java.sh`, new): for Linux and macOS with a
   Java 17 or newer.
-- `asciiverse/THIRD-PARTY.md`, `License/LICENSE (JOrbis)` (new),
+- `asciiverse/THIRD-PARTY.md`, `licenses/LICENSE (JOrbis)` (new),
   `LICENSE_OTHER`: what else is inside.
 - `.github/workflows/asciiverse-release.yml` (new): builds the jar once, runs
   upstream's tests, and builds the archives for Linux (glibc), macOS and
