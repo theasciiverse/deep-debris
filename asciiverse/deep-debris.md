@@ -1,8 +1,8 @@
-**EIGHT STEPS WIDE, EIGHT STEPS DEEP, SOLID STONE. IT IS ALL YOU HAVE, AND THE SKY HAS STARTED THROWING THINGS AT IT.**
+**TODAY'S WEATHER: ROCKS, PUMPKINS, A BARD, SCATTERED BEES AND A VOLCANO TOWARD EVENING.**
 
-The first one is a rock. Fine. Then a pumpkin. Then a barrel, and it turns out to be the kind that explodes. A bard comes down and starts to play. Somewhere below you, something is on fire.
+You have a small square of solid stone, eight steps by eight, and the sky is throwing things at it. A rock, fine. A pumpkin, all right. A barrel, which turns out to be the kind that explodes. A bard, who starts to play. Somewhere below you, something is on fire.
 
-Everything that falls is a cube, and every cube has ideas. Water wants to go down, bees want a hive, the drone picks up other people's things and carries them off. Nobody waits for you. Hit a cube until it breaks and its parts are yours. See enough of them fall and you know how to make your own.
+Deep Debris is **a survival sandbox where everything is a cube and every cube has ideas**. Water wants to go down. Bees want a hive. The drone picks up other people's things and carries them off. Do you keep that flamethrower that just landed, for protection? Or smash it, before it gets ideas about *you*? Break a cube and its parts are yours. Watch enough of them fall, and you know how to make your own.
 
 *You could build a wall, or a castle, or a volcano. It's your square.*
 
@@ -14,7 +14,7 @@ Everything that falls is a cube, and every cube has ideas. Water wants to go dow
 - **As hard as you like**: a sandbox, a core to defend, hunger, one life only, or a world that was busy for an hour before you arrive
 - **A tutorial** that takes your hand, and a soundscape worth sitting still for
 
-A tip: look up. The bottom line tells you what falls next.
+A tip: look up. The bottom line tells you what falls next!
 
 ## Controls
 
@@ -33,7 +33,7 @@ If some symbols show up as empty boxes, your terminal's font doesn't have them. 
 
 ## History
 
-Abstruse Paradox started Deep Debris in February 2024 and has added to it ever since, close to two thousand changes so far. In the autumn of 2026 a small card game, Decklike, grew out of the same code. Deep Debris itself is not finished, and it doesn't look like a thing that wants to be.
+Abstruse Paradox began Deep Debris in February 2024 and has made close to two thousand changes since, most of which seem to have started with the words "what if". What if every cube had a sound of its own? What if the worms could dig? In 2026 a small card game, Decklike, fell out of it, too. Deep Debris itself isn't finished, and it doesn't look like a thing that ever wants to be.
 
 ## Credits
 
